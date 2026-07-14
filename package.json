@@ -1,0 +1,23 @@
+{
+  "name": "linkedin-publisher-mastra",
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "mastra dev",
+    "build": "tsc",
+    "start": "node dist/index.js"
+  },
+  "dependencies": {
+    "@ai-sdk/groq": "^1.2.9",
+    "@ai-sdk/openai": "^4.0.13",
+    "@mastra/core": "^0.6.0",
+    "dotenv": "^17.4.2",
+    "sharp": "^0.35.3",
+    "zod": "^3.24.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "tsx": "^4.23.1",
+    "typescript": "^5.7.0"
+  }
+}
