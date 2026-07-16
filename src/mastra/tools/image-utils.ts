@@ -22,6 +22,20 @@ const IMAGE_CATALOG: Record<string, { id: string; alt: string }[]> = {
     { id: '1518770660439-4636190af475', alt: 'Technology infrastructure' },
     { id: '1504639725590-34d0984388bd', alt: 'Programming code' },
   ],
+  'havoktrade': [
+    { id: '1473341308589-31f40200e85b', alt: 'Energy trading dashboard' },
+    { id: '1518770660439-4636190af475', alt: 'Circuit board technology' },
+    { id: '1504639725590-34d0984388bd', alt: 'Programming code' },
+  ],
+  'energy': [
+    { id: '1473341308589-31f40200e85b', alt: 'Energy trading' },
+    { id: '1518770660439-4636190af475', alt: 'Circuit board energy grid' },
+    { id: '1504639725590-34d0984388bd', alt: 'Programming for energy' },
+  ],
+  'market': [
+    { id: '1473341308589-31f40200e85b', alt: 'Market trading' },
+    { id: '1611974788595-6e3e73a1b1e7', alt: 'Data charts' },
+  ],
   'default': [
     { id: '1677442136019-21780ecad995', alt: 'AI concept' },
     { id: '1485827404703-89b55fcc595e', alt: 'Technology' },

@@ -12,6 +12,10 @@ const TOPICS = [
   'Agent-to-Agent protocols: Why A2A changes everything',
   'Scaling AI agents: From prototype to 50-cluster production',
   'Open-source AI tooling that shipped in 2026',
+  'Deep Agents for energy market intelligence — combining LangGraph, Groq LLM, and Tavily web search into a research agent that queries real-time market data. Custom tools, planning loop, and supervisor agent pattern.',
+  'Context Engineering for AI agents — the AGENTS.md pattern for externalized system prompts. Injecting domain context via StateBackend, FilesystemBackend, and StoreBackend. Skills pattern for isolating domain knowledge.',
+  'File persistence backends for AI agent memory — StateBackend vs FilesystemBackend vs StoreBackend. Ephemeral per-thread state vs real disk persistence vs cross-thread BaseStore.',
+  'Subagents and structured outputs — delegating research to specialized subagents with web search, and using Pydantic response_format for typed structured outputs. Free-form agents vs structured output agents in production.',
 ];
 
 async function main() {
@@ -33,8 +37,8 @@ async function main() {
   console.log('📝 Generating post & preparing image...\n');
   const result = await run.start({ triggerData: { topic } });
 
-  const results = result.results as Record<string, unknown>;
-  const publishStep = results?.publish as
+  const results = result.results as Record<string, { status: string; output?: Record<string, unknown>; error?: string }>;
+  const publishOutput = results?.publish?.output as
     | {
         status: string;
         postId?: string;
@@ -44,13 +48,13 @@ async function main() {
       }
     | undefined;
 
-  if (publishStep?.status === 'published') {
+  if (publishOutput?.status === 'published') {
     console.log('✅ Published successfully!');
-    if (publishStep.hasImage) {
-      console.log(`   🖼️  Image included: ${publishStep.imageAlt}`);
+    if (publishOutput.hasImage) {
+      console.log(`   🖼️  Image included: ${publishOutput.imageAlt}`);
     }
-    console.log(`   Post ID : ${publishStep.postId}`);
-    console.log(`   Time    : ${publishStep.publishedAt}`);
+    console.log(`   Post ID : ${publishOutput.postId}`);
+    console.log(`   Time    : ${publishOutput.publishedAt}`);
   } else {
     const draftStep = results?.draftPost as
       | { status: string; output?: { draft: string }; error?: string }

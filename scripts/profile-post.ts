@@ -170,7 +170,10 @@ ${topRepos}
 
 Full walkthrough → github.com/deb888
 
-What does YOUR GitHub profile say about you? Drop a link — I'd love to see it. 👇`;
+What does YOUR GitHub profile say about you? Drop a link — I'd love to see it. 👇
+
+--
+🤖 This is an AI-generated automated post.`;
 }
 
 async function main() {

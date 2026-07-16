@@ -290,7 +290,10 @@ Mastra workflow → Groq inference (llama-3.3-70b) → LinkedIn API → SVG/Shar
 
 ⚡ Key insight from Stripe's Minions project (1,300 AI PRs/week): The big gains don't come from one tool. They come from building a harness — deterministic workflows that give AI creativity a safe container to run in.
 
-What does YOUR AI dev stack look like? 🛠️`;
+What does YOUR AI dev stack look like? 🛠️
+
+--
+🤖 This is an AI-generated automated post.`;
 
   const body = {
     author: process.env.LINKEDIN_USER_URN,

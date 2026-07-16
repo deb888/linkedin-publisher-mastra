@@ -17,7 +17,8 @@ const draftPost = createStep({
       );
     }
 
-    return { draft };
+    const withDisclaimer = `${draft.trim()}\n\n--\n🤖 This is an AI-generated automated post.`;
+    return { draft: withDisclaimer };
   },
 });
 

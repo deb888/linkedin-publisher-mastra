@@ -46,7 +46,10 @@ The hybrid approach: RAG for retrieval + long-context for synthesis = best of bo
 
 What's your context strategy?
 
-#AI #LLM #RAG #ContextEngineering #GenAI #MachineLearning #Mastra #Groq #VectorSearch #LongContext`
+#AI #LLM #RAG #ContextEngineering #GenAI #MachineLearning #Mastra #Groq #VectorSearch #LongContext
+
+--
+🤖 This is an AI-generated automated post.`
   },
   {
     id: 'model-routing',
@@ -73,7 +76,10 @@ Real-world results: 68% cost reduction, 2.3x throughput gain, 99.2% quality main
 
 Route smart. Save big. Ship fast.
 
-#AI #LLM #ModelRouting #CostOptimization #GenAI #MLOps #Mastra #Groq #Inference #Architecture`
+#AI #LLM #ModelRouting #CostOptimization #GenAI #MLOps #Mastra #Groq #Inference #Architecture
+
+--
+🤖 This is an AI-generated automated post.`
   },
   {
     id: 'eval-framework',
@@ -103,7 +109,10 @@ Pass@1 (correctness) | Latency p99 (UX) | Cost/1K (efficiency) | Hallucination r
 
 Stop guessing. Start measuring.
 
-#AI #LLM #Eval #LLMAsJudge #GenAI #MLOps #Mastra #Groq #Observability #Quality`
+#AI #LLM #Eval #LLMAsJudge #GenAI #MLOps #Mastra #Groq #Observability #Quality
+
+--
+🤖 This is an AI-generated automated post.`
   },
   {
     id: 'fine-tuning-flywheel',
@@ -131,7 +140,10 @@ Real results (Llama 3.1 8B → domain expert): +23% accuracy, 4.2x faster, $47 t
 
 Build the flywheel. Let it spin.
 
-#AI #FineTuning #LoRA #QLoRA #Distillation #SyntheticData #GenAI #Llama #MLOps #Mastra #Groq`
+#AI #FineTuning #LoRA #QLoRA #Distillation #SyntheticData #GenAI #Llama #MLOps #Mastra #Groq
+
+--
+🤖 This is an AI-generated automated post.`
   },
   {
     id: 'guardrails-pipeline',
@@ -161,7 +173,10 @@ HUMAN: Escalate to review queue (last resort)
 
 Guardrails let you ship fast AND sleep at night.
 
-#AI #LLM #Guardrails #Production #GenAI #MLOps #Mastra #Groq #Reliability #Architecture`
+#AI #LLM #Guardrails #Production #GenAI #MLOps #Mastra #Groq #Reliability #Architecture
+
+--
+🤖 This is an AI-generated automated post.`
   },
   {
     id: 'multi-agent',
@@ -190,7 +205,10 @@ Production reality check:
 
 Don't over-engineer. Compose with purpose.
 
-#AI #Agents #MultiAgent #Orchestration #LangGraph #Mastra #CrewAI #GenAI #Architecture #MLOps`
+#AI #Agents #MultiAgent #Orchestration #LangGraph #Mastra #CrewAI #GenAI #Architecture #MLOps
+
+--
+🤖 This is an AI-generated automated post.`
   }
 ];
 
